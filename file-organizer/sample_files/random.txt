@@ -1,0 +1,7 @@
+Ez egy véletlenszerűen generált szövegfájl.
+
+Cél: gyakorlás programozáshoz és fájlkezeléshez.
+
+Tartalom: - sor 1: alfa - sor 2: beta - sor 3: gamma
+
+Vége.
