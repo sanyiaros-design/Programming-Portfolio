@@ -49,8 +49,8 @@ def create_folder(destination_folder):
     os.makedirs(destination_folder, exist_ok=True)
 
 
-source_folder = "C:/Users/Lacika/Desktop/elso proba projektek/teszt_mappa"
-destination_root = "C:/Users/Lacika/Desktop/fajlok/"
+source_folder = ""
+destination_root = ""
 
 while True:
     permission = True
