@@ -275,4 +275,4 @@ while sorted_grades_index > -1:
     sorted_grades_index -= 1
     used_indexes.append(index)
 
-    print(f"   {student}: {grade:.2f}")
+    print(f"   {student}: {grade}")
